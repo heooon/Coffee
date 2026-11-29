@@ -1,7 +1,7 @@
 {
     "success": true,
     "count": 106,
-    "last_scraped": "2026-11-28 15:18",
+    "last_scraped": "2026-11-29 22:00",
     "products": [
         {
             "store": "502",
@@ -666,7 +666,7 @@
             "price": 13000,
             "imageUrl": "https://shop-phinf.pstatic.net/20251001_99/1759255661969YNx4O_JPEG/935229015042760_2119691461.jpg",
             "productUrl": "https://smartstore.naver.com/monthcoffee/products/6938272737",
-            "soldOut": false,
+            "soldOut": true,
             "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
         },
         {
