@@ -1,14 +1,14 @@
 {
     "success": true,
-    "count": 106,
-    "last_scraped": "2026-12-01 05:53",
+    "count": 107,
+    "last_scraped": "2026-12-01 23:17",
     "products": [
         {
             "store": "502",
-            "name": "에티오피아 예가체프 게뎁 초르소 워시드",
-            "price": 22000,
-            "imageUrl": "https://ecimg.cafe24img.com/pg514b21282409045/coffee502com/web/product/medium/20260801/e3fcbaca749214a70ec5369ab9dcbc10.png",
-            "productUrl": "https://502coffee.com/product/에티오피아-예가체프-게뎁-초르소-워시드/184/category/24/display/1/",
+            "name": "[12월의 커피] 러브 액츄얼리 (12/7 출고 예정)",
+            "price": 23800,
+            "imageUrl": "https://ecimg.cafe24img.com/pg514b21282409045/coffee502com/web/product/medium/20240521/38559f9cd918073a5f4559448e18f8c2.png",
+            "productUrl": "https://502coffee.com/product/12월의-커피-러브-액츄얼리-127-출고-예정/81/category/24/display/1/",
             "soldOut": false,
             "categoryUrl": "https://502coffee.com/category/%EC%9B%90%EB%91%90/24/"
         },
@@ -23,10 +23,10 @@
         },
         {
             "store": "502",
-            "name": "에티오피아 시다마 벤사 하마쇼 내추럴",
+            "name": "에티오피아 예가체프 게뎁 초르소 워시드",
             "price": 22000,
-            "imageUrl": "https://ecimg.cafe24img.com/pg514b21282409045/coffee502com/web/product/medium/20261002/eb56ab995703e5f4dc661314bfd45c99.png",
-            "productUrl": "https://502coffee.com/product/에티오피아-시다마-벤사-하마쇼-내추럴/185/category/24/display/1/",
+            "imageUrl": "https://ecimg.cafe24img.com/pg514b21282409045/coffee502com/web/product/medium/20260801/e3fcbaca749214a70ec5369ab9dcbc10.png",
+            "productUrl": "https://502coffee.com/product/에티오피아-예가체프-게뎁-초르소-워시드/184/category/24/display/1/",
             "soldOut": false,
             "categoryUrl": "https://502coffee.com/category/%EC%9B%90%EB%91%90/24/"
         },
@@ -81,6 +81,15 @@
             "price": 18000,
             "imageUrl": "https://ecimg.cafe24img.com/pg514b21282409045/coffee502com/web/product/medium/20240521/e3903301e406b3b9b39b56c331e2a42a.png",
             "productUrl": "https://502coffee.com/product/디카페인-pillow-필로우/13/category/24/display/1/",
+            "soldOut": false,
+            "categoryUrl": "https://502coffee.com/category/%EC%9B%90%EB%91%90/24/"
+        },
+        {
+            "store": "502",
+            "name": "에티오피아 시다마 벤사 하마쇼 내추럴",
+            "price": 22000,
+            "imageUrl": "https://ecimg.cafe24img.com/pg514b21282409045/coffee502com/web/product/medium/20261002/eb56ab995703e5f4dc661314bfd45c99.png",
+            "productUrl": "https://502coffee.com/product/에티오피아-시다마-벤사-하마쇼-내추럴/185/category/24/display/1/",
             "soldOut": false,
             "categoryUrl": "https://502coffee.com/category/%EC%9B%90%EB%91%90/24/"
         },
