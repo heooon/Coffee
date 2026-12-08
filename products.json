@@ -1,7 +1,7 @@
 {
     "success": true,
     "count": 93,
-    "last_scraped": "2026-12-07 07:41",
+    "last_scraped": "2026-12-08 18:51",
     "products": [
         {
             "store": "존스몰",
@@ -639,7 +639,7 @@
             "price": 16000,
             "imageUrl": "https://shop-phinf.pstatic.net/20260908_138/178883396793809yeD_JPEG/28435175946167144_731835162.jpg",
             "productUrl": "https://smartstore.naver.com/monthcoffee/products/13751163098",
-            "soldOut": false,
+            "soldOut": true,
             "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
         },
         {
