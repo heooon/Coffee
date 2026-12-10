@@ -518,10 +518,10 @@
         },
         {
             "store": "먼스커피",
-            "name": "[12월의 원두] 온두라스 엘 트라이앵글로 파라이네마 내추럴 200g",
-            "price": 22000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20261130_120/17960205628497WbXl_JPEG/42765271990885264_1693888817.jpg",
-            "productUrl": "https://smartstore.naver.com/monthcoffee/products/13909878873",
+            "name": "[대용량,납품,사무실원두] 고소한 마호가니 블렌드 원두커피 1kg",
+            "price": 24200,
+            "imageUrl": "https://shop-phinf.pstatic.net/20260119_149/1768748933908BuBtC_JPEG/6353960733153092_537545109.jpg",
+            "productUrl": "https://smartstore.naver.com/monthcoffee/products/10078798593",
             "soldOut": false,
             "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
         },
@@ -554,6 +554,15 @@
         },
         {
             "store": "먼스커피",
+            "name": "[12월의 원두] 온두라스 엘 트라이앵글로 파라이네마 내추럴 200g",
+            "price": 22000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261130_120/17960205628497WbXl_JPEG/42765271990885264_1693888817.jpg",
+            "productUrl": "https://smartstore.naver.com/monthcoffee/products/13909878873",
+            "soldOut": false,
+            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
+        },
+        {
+            "store": "먼스커피",
             "name": "[먼스커피] 블라썸 블렌드 스페셜티 원두 500g",
             "price": 27000,
             "imageUrl": "https://shop-phinf.pstatic.net/20251001_72/1759258771026JHkDL_PNG/13418710509750473_355818735.png",
@@ -581,15 +590,6 @@
         },
         {
             "store": "먼스커피",
-            "name": "[대용량,납품,사무실원두] 고소한 마호가니 블렌드 원두커피 1kg",
-            "price": 24200,
-            "imageUrl": "https://shop-phinf.pstatic.net/20260119_149/1768748933908BuBtC_JPEG/6353960733153092_537545109.jpg",
-            "productUrl": "https://smartstore.naver.com/monthcoffee/products/10078798593",
-            "soldOut": false,
-            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
-        },
-        {
-            "store": "먼스커피",
             "name": "[먼스커피] 콜롬비아 엘 타블론 라 페냐 워시드 200g",
             "price": 15000,
             "imageUrl": "https://shop-phinf.pstatic.net/20251001_242/1759255684166jgFsP_JPEG/9119335701999943_1941449697.jpg",
@@ -603,15 +603,6 @@
             "price": 12000,
             "imageUrl": "https://shop-phinf.pstatic.net/20261011_108/1791704852520c0kjV_JPEG/125837705645783395_1167818288.jpg",
             "productUrl": "https://smartstore.naver.com/monthcoffee/products/13804814761",
-            "soldOut": false,
-            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
-        },
-        {
-            "store": "먼스커피",
-            "name": "[대용량,납품,사무실원두] 고소한 마호가니 블렌드 원두커피 5kg",
-            "price": 115500,
-            "imageUrl": "https://shop-phinf.pstatic.net/20260401_216/17750547541850hhs7_JPEG/28649666333246987_2006165308.jpg",
-            "productUrl": "https://smartstore.naver.com/monthcoffee/products/13338978906",
             "soldOut": false,
             "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
         },
@@ -757,6 +748,15 @@
             "imageUrl": "https://shop-phinf.pstatic.net/20260410_185/17758218516291wmkr_PNG/16968581340571385_1582902144.png",
             "productUrl": "https://smartstore.naver.com/monthcoffee/products/13382710193",
             "soldOut": true,
+            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
+        },
+        {
+            "store": "먼스커피",
+            "name": "[대용량,납품,사무실원두] 고소한 마호가니 블렌드 원두커피 5kg",
+            "price": 115500,
+            "imageUrl": "https://shop-phinf.pstatic.net/20260401_216/17750547541850hhs7_JPEG/28649666333246987_2006165308.jpg",
+            "productUrl": "https://smartstore.naver.com/monthcoffee/products/13338978906",
+            "soldOut": false,
             "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
         },
         {
