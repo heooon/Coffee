@@ -1,7 +1,7 @@
 {
     "success": true,
-    "count": 93,
-    "last_scraped": "2026-12-13 08:45",
+    "count": 96,
+    "last_scraped": "2026-12-13 20:42",
     "products": [
         {
             "store": "존스몰",
@@ -77,37 +77,10 @@
         },
         {
             "store": "딥다이브",
-            "name": "케냐 키암부 음차나 TOP 내추럴 100g, 1개",
-            "price": 11000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20260916_96/1789564644469aWOhe_PNG/12117925487354973_795573882.png",
-            "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13746852036",
-            "soldOut": false,
-            "categoryUrl": "https://m.smartstore.naver.com/deepdiveroasters/category/811c59eb9bcc48fc9fbe6300ec14f760?cp=1"
-        },
-        {
-            "store": "딥다이브",
-            "name": "에티오피아 구지 우라가 야비토 토메 74112 내추럴 500g, 1개",
-            "price": 34000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20260916_82/1789564665335btlFg_PNG/12221077646033996_2106666941.png",
-            "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13746827058",
-            "soldOut": false,
-            "categoryUrl": "https://m.smartstore.naver.com/deepdiveroasters/category/811c59eb9bcc48fc9fbe6300ec14f760?cp=1"
-        },
-        {
-            "store": "딥다이브",
-            "name": "에티오피아 구지 우라가 야비토 토메 74112 내추럴 200g, 1개",
-            "price": 15000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20260916_82/1789564665335btlFg_PNG/12221077646033996_2106666941.png",
-            "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13746827056",
-            "soldOut": false,
-            "categoryUrl": "https://m.smartstore.naver.com/deepdiveroasters/category/811c59eb9bcc48fc9fbe6300ec14f760?cp=1"
-        },
-        {
-            "store": "딥다이브",
-            "name": "케냐 니에리 타게이니 SL28 슈퍼내추럴 100g",
-            "price": 14000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20260916_280/1789564858849SAkug_PNG/47942955104478152_266327659.png",
-            "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13722881210",
+            "name": "에티오피아 투레 와지 하로 와추 74110, 74112 내추럴 100g, 1개",
+            "price": 11500,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261103_159/1793708532393JM6le_PNG/48401045321760218_419175617.png",
+            "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13849354941",
             "soldOut": false,
             "categoryUrl": "https://m.smartstore.naver.com/deepdiveroasters/category/811c59eb9bcc48fc9fbe6300ec14f760?cp=1"
         },
@@ -122,11 +95,65 @@
         },
         {
             "store": "딥다이브",
+            "name": "에티오피아 합타무 페카두 아가 단체 74110, 74112 워시드 100g, 1개",
+            "price": 11000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261103_268/1793708139238k2WL3_PNG/33878077279271801_1972787394.png",
+            "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13849342015",
+            "soldOut": false,
+            "categoryUrl": "https://m.smartstore.naver.com/deepdiveroasters/category/811c59eb9bcc48fc9fbe6300ec14f760?cp=1"
+        },
+        {
+            "store": "딥다이브",
+            "name": "에티오피아 구지 함벨라 고요 무산소 내추럴 100g, 1개",
+            "price": 14500,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261027_128/1793088771344Rqsdp_PNG/7798670097099247_1765191429.png",
+            "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13834727743",
+            "soldOut": false,
+            "categoryUrl": "https://m.smartstore.naver.com/deepdiveroasters/category/811c59eb9bcc48fc9fbe6300ec14f760?cp=1"
+        },
+        {
+            "store": "딥다이브",
+            "name": "에티오피아 구지 부쿠 사이사 나르도스 무산소 내추럴 100g, 1개",
+            "price": 13000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261027_251/1793088504009k0gSw_PNG/87202726881134548_1898269243.png",
+            "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13834696057",
+            "soldOut": false,
+            "categoryUrl": "https://m.smartstore.naver.com/deepdiveroasters/category/811c59eb9bcc48fc9fbe6300ec14f760?cp=1"
+        },
+        {
+            "store": "딥다이브",
             "name": "케냐 키암부 NK Farm AB 풀리 워시드 ACT 케냐 옥션랏 100g, 1개",
             "price": 11000,
             "imageUrl": "https://shop-phinf.pstatic.net/20261002_268/1790909058793cpdHp_PNG/15876875373513881_2031199215.png",
             "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13830341144",
-            "soldOut": false,
+            "soldOut": true,
+            "categoryUrl": "https://m.smartstore.naver.com/deepdiveroasters/category/811c59eb9bcc48fc9fbe6300ec14f760?cp=1"
+        },
+        {
+            "store": "딥다이브",
+            "name": "케냐 키암부 음차나 TOP 내추럴 100g, 1개",
+            "price": 11000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20260916_96/1789564644469aWOhe_PNG/12117925487354973_795573882.png",
+            "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13746852036",
+            "soldOut": true,
+            "categoryUrl": "https://m.smartstore.naver.com/deepdiveroasters/category/811c59eb9bcc48fc9fbe6300ec14f760?cp=1"
+        },
+        {
+            "store": "딥다이브",
+            "name": "에티오피아 구지 우라가 야비토 토메 74112 내추럴 200g, 1개",
+            "price": 15000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20260916_82/1789564665335btlFg_PNG/12221077646033996_2106666941.png",
+            "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13746827056",
+            "soldOut": true,
+            "categoryUrl": "https://m.smartstore.naver.com/deepdiveroasters/category/811c59eb9bcc48fc9fbe6300ec14f760?cp=1"
+        },
+        {
+            "store": "딥다이브",
+            "name": "케냐 니에리 타게이니 SL28 슈퍼내추럴 100g",
+            "price": 14000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20260916_280/1789564858849SAkug_PNG/47942955104478152_266327659.png",
+            "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13722881210",
+            "soldOut": true,
             "categoryUrl": "https://m.smartstore.naver.com/deepdiveroasters/category/811c59eb9bcc48fc9fbe6300ec14f760?cp=1"
         },
         {
