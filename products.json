@@ -1,7 +1,7 @@
 {
     "success": true,
     "count": 96,
-    "last_scraped": "2026-12-16 03:20",
+    "last_scraped": "2026-12-16 18:10",
     "products": [
         {
             "store": "존스몰",
@@ -563,6 +563,15 @@
         },
         {
             "store": "먼스커피",
+            "name": "[먼스커피] 블라썸 블렌드 스페셜티 원두 200g",
+            "price": 15000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20260419_113/177660972209527YvP_JPEG/3432084485121573_1765255135.jpg",
+            "productUrl": "https://smartstore.naver.com/monthcoffee/products/12484468908",
+            "soldOut": false,
+            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
+        },
+        {
+            "store": "먼스커피",
             "name": "[먼스커피] 디카페인 스페셜티 원두 500g",
             "price": 25000,
             "imageUrl": "https://shop-phinf.pstatic.net/20251001_153/1759258688311azwTH_PNG/93391610322030118_52626605.png",
@@ -577,24 +586,6 @@
             "imageUrl": "https://shop-phinf.pstatic.net/20251001_56/1759258788290c7TAU_PNG/76585719784266521_1722002598.png",
             "productUrl": "https://smartstore.naver.com/monthcoffee/products/10498056473",
             "soldOut": false,
-            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
-        },
-        {
-            "store": "먼스커피",
-            "name": "[먼스커피] 블라썸 블렌드 스페셜티 원두 200g",
-            "price": 15000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20260419_113/177660972209527YvP_JPEG/3432084485121573_1765255135.jpg",
-            "productUrl": "https://smartstore.naver.com/monthcoffee/products/12484468908",
-            "soldOut": false,
-            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
-        },
-        {
-            "store": "먼스커피",
-            "name": "[11월의 원두] 케냐 카구뉴 AA 워시드 200g",
-            "price": 20000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20261030_150/1793361442432ksvzk_JPEG/47927690343188908_1221673136.jpg",
-            "productUrl": "https://smartstore.naver.com/monthcoffee/products/13840690009",
-            "soldOut": true,
             "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
         },
         {
@@ -617,10 +608,73 @@
         },
         {
             "store": "먼스커피",
+            "name": "[11월의 원두] 케냐 카구뉴 AA 워시드 200g",
+            "price": 20000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261030_150/1793361442432ksvzk_JPEG/47927690343188908_1221673136.jpg",
+            "productUrl": "https://smartstore.naver.com/monthcoffee/products/13840690009",
+            "soldOut": true,
+            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
+        },
+        {
+            "store": "먼스커피",
+            "name": "[먼스커피] 코스타리카 로스 산토스 디카페인 200g",
+            "price": 16000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20260410_185/17758218516291wmkr_PNG/16968581340571385_1582902144.png",
+            "productUrl": "https://smartstore.naver.com/monthcoffee/products/13382710193",
+            "soldOut": false,
+            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
+        },
+        {
+            "store": "먼스커피",
+            "name": "[먼스커피] 블라썸 블렌드 스페셜티 원두 500g",
+            "price": 27000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20251001_72/1759258771026JHkDL_PNG/13418710509750473_355818735.png",
+            "productUrl": "https://smartstore.naver.com/monthcoffee/products/12484933693",
+            "soldOut": false,
+            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
+        },
+        {
+            "store": "먼스커피",
             "name": "[대용량,납품,사무실원두] 고소한 마호가니 블렌드 원두커피 1kg",
             "price": 24200,
             "imageUrl": "https://shop-phinf.pstatic.net/20260119_149/1768748933908BuBtC_JPEG/6353960733153092_537545109.jpg",
             "productUrl": "https://smartstore.naver.com/monthcoffee/products/10078798593",
+            "soldOut": false,
+            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
+        },
+        {
+            "store": "먼스커피",
+            "name": "[먼스커피] 디카페인 스페셜티 원두 200g",
+            "price": 13000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20251001_5/1759255470257BsOLQ_JPEG/93388341384246615_1184025766.jpg",
+            "productUrl": "https://smartstore.naver.com/monthcoffee/products/6083188147",
+            "soldOut": false,
+            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
+        },
+        {
+            "store": "먼스커피",
+            "name": "[먼스커피] 에티오피아 알로 치라카 허니 100g",
+            "price": 14000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261216_285/17974011045229aPqn_JPEG/131534018776619157_1069037027.jpg",
+            "productUrl": "https://smartstore.naver.com/monthcoffee/products/13954427508",
+            "soldOut": false,
+            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
+        },
+        {
+            "store": "먼스커피",
+            "name": "[먼스커피] 브라질 파젠다 호도무뇨 게이샤 다크룸 퍼멘테이션 내추럴 16/18 100g",
+            "price": 15000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261216_33/1797400876677U5rjz_JPEG/131533726807960610_855004783.jpg",
+            "productUrl": "https://smartstore.naver.com/monthcoffee/products/13954420040",
+            "soldOut": false,
+            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
+        },
+        {
+            "store": "먼스커피",
+            "name": "[먼스커피] 겨울 시즈널 블렌드 '함박눈' 100g",
+            "price": 15000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261216_131/1797397387585k0FTH_JPEG/15295273130264760_1782029421.jpg",
+            "productUrl": "https://smartstore.naver.com/monthcoffee/products/13954298177",
             "soldOut": false,
             "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
         },
@@ -734,15 +788,6 @@
         },
         {
             "store": "먼스커피",
-            "name": "[먼스커피] 코스타리카 로스 산토스 디카페인 200g",
-            "price": 16000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20260410_185/17758218516291wmkr_PNG/16968581340571385_1582902144.png",
-            "productUrl": "https://smartstore.naver.com/monthcoffee/products/13382710193",
-            "soldOut": false,
-            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
-        },
-        {
-            "store": "먼스커피",
             "name": "[대용량,납품,사무실원두] 고소한 마호가니 블렌드 원두커피 10kg",
             "price": 220000,
             "imageUrl": "https://shop-phinf.pstatic.net/20260401_135/17750547016096Rlve_JPEG/24633857511272769_824300623.jpg",
@@ -815,56 +860,11 @@
         },
         {
             "store": "먼스커피",
-            "name": "[먼스커피] 블라썸 블렌드 스페셜티 원두 500g",
-            "price": 27000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20251001_72/1759258771026JHkDL_PNG/13418710509750473_355818735.png",
-            "productUrl": "https://smartstore.naver.com/monthcoffee/products/12484933693",
-            "soldOut": false,
-            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
-        },
-        {
-            "store": "먼스커피",
             "name": "[먼스커피] 콜롬비아 엘 타블론 라 페냐 워시드 200g",
             "price": 15000,
             "imageUrl": "https://shop-phinf.pstatic.net/20251001_242/1759255684166jgFsP_JPEG/9119335701999943_1941449697.jpg",
             "productUrl": "https://smartstore.naver.com/monthcoffee/products/6938294768",
             "soldOut": false,
-            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
-        },
-        {
-            "store": "먼스커피",
-            "name": "[먼스커피] 브라질 다테하 풀블룸 200g",
-            "price": 13000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20251001_99/1759255661969YNx4O_JPEG/935229015042760_2119691461.jpg",
-            "productUrl": "https://smartstore.naver.com/monthcoffee/products/6938272737",
-            "soldOut": true,
-            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
-        },
-        {
-            "store": "먼스커피",
-            "name": "하리오v60 커피필터 1-4인용 백색 100매",
-            "price": 4500,
-            "imageUrl": "https://shop-phinf.pstatic.net/20220218_186/1645162175427bH1hU_JPEG/46297958916439436_144658864.jpg",
-            "productUrl": "https://smartstore.naver.com/monthcoffee/products/6316872259",
-            "soldOut": true,
-            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
-        },
-        {
-            "store": "먼스커피",
-            "name": "[먼스커피] 디카페인 스페셜티 원두 200g",
-            "price": 13000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20251001_5/1759255470257BsOLQ_JPEG/93388341384246615_1184025766.jpg",
-            "productUrl": "https://smartstore.naver.com/monthcoffee/products/6083188147",
-            "soldOut": false,
-            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
-        },
-        {
-            "store": "먼스커피",
-            "name": "[먼스커피] 에티오피아 예가체프 첼바 코티 G1 내추럴 200g",
-            "price": 16000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20251001_257/1759255632394feKOE_JPEG/93388505526358904_2025647601.jpg",
-            "productUrl": "https://smartstore.naver.com/monthcoffee/products/5162957432",
-            "soldOut": true,
             "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
         }
     ]
