@@ -1,7 +1,7 @@
 {
     "success": true,
-    "count": 89,
-    "last_scraped": "2026-12-21 20:35",
+    "count": 90,
+    "last_scraped": "2026-12-22 05:51",
     "products": [
         {
             "store": "존스몰",
@@ -77,33 +77,6 @@
         },
         {
             "store": "딥다이브",
-            "name": "에티오피아 투레 와지 하로 와추 74110, 74112 내추럴 100g, 1개",
-            "price": 11500,
-            "imageUrl": "https://shop-phinf.pstatic.net/20261103_159/1793708532393JM6le_PNG/48401045321760218_419175617.png",
-            "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13849354941",
-            "soldOut": false,
-            "categoryUrl": "https://m.smartstore.naver.com/deepdiveroasters/category/811c59eb9bcc48fc9fbe6300ec14f760?cp=1"
-        },
-        {
-            "store": "딥다이브",
-            "name": "과테말라 엘 소코로 게이샤 워시드 100g",
-            "price": 25000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20261024_248/1792847984666AdyIr_PNG/65780115848727517_241550482.png",
-            "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13830456050",
-            "soldOut": false,
-            "categoryUrl": "https://m.smartstore.naver.com/deepdiveroasters/category/811c59eb9bcc48fc9fbe6300ec14f760?cp=1"
-        },
-        {
-            "store": "딥다이브",
-            "name": "에티오피아 합타무 페카두 아가 단체 74110, 74112 워시드 100g, 1개",
-            "price": 11000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20261103_268/1793708139238k2WL3_PNG/33878077279271801_1972787394.png",
-            "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13849342015",
-            "soldOut": false,
-            "categoryUrl": "https://m.smartstore.naver.com/deepdiveroasters/category/811c59eb9bcc48fc9fbe6300ec14f760?cp=1"
-        },
-        {
-            "store": "딥다이브",
             "name": "에티오피아 구지 함벨라 고요 무산소 내추럴 100g, 1개",
             "price": 14500,
             "imageUrl": "https://shop-phinf.pstatic.net/20261027_128/1793088771344Rqsdp_PNG/7798670097099247_1765191429.png",
@@ -113,11 +86,47 @@
         },
         {
             "store": "딥다이브",
+            "name": "과테말라 우에우에테낭고 와이칸 워시드 200g, 1개",
+            "price": 12000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20260916_105/1789564730450k9jw9_PNG/123697563498499150_1715444943.png",
+            "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13705832905",
+            "soldOut": false,
+            "categoryUrl": "https://m.smartstore.naver.com/deepdiveroasters/category/811c59eb9bcc48fc9fbe6300ec14f760?cp=1"
+        },
+        {
+            "store": "딥다이브",
+            "name": "에티오피아 투레 와지 하로 와추 74110, 74112 내추럴 100g, 1개",
+            "price": 11500,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261103_159/1793708532393JM6le_PNG/48401045321760218_419175617.png",
+            "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13849354941",
+            "soldOut": true,
+            "categoryUrl": "https://m.smartstore.naver.com/deepdiveroasters/category/811c59eb9bcc48fc9fbe6300ec14f760?cp=1"
+        },
+        {
+            "store": "딥다이브",
+            "name": "에티오피아 합타무 페카두 아가 단체 74110, 74112 워시드 100g, 1개",
+            "price": 11000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261103_268/1793708139238k2WL3_PNG/33878077279271801_1972787394.png",
+            "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13849342015",
+            "soldOut": true,
+            "categoryUrl": "https://m.smartstore.naver.com/deepdiveroasters/category/811c59eb9bcc48fc9fbe6300ec14f760?cp=1"
+        },
+        {
+            "store": "딥다이브",
             "name": "에티오피아 구지 부쿠 사이사 나르도스 무산소 내추럴 100g, 1개",
             "price": 13000,
             "imageUrl": "https://shop-phinf.pstatic.net/20261027_251/1793088504009k0gSw_PNG/87202726881134548_1898269243.png",
             "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13834696057",
             "soldOut": false,
+            "categoryUrl": "https://m.smartstore.naver.com/deepdiveroasters/category/811c59eb9bcc48fc9fbe6300ec14f760?cp=1"
+        },
+        {
+            "store": "딥다이브",
+            "name": "과테말라 엘 소코로 게이샤 워시드 100g",
+            "price": 25000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261024_248/1792847984666AdyIr_PNG/65780115848727517_241550482.png",
+            "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13830456050",
+            "soldOut": true,
             "categoryUrl": "https://m.smartstore.naver.com/deepdiveroasters/category/811c59eb9bcc48fc9fbe6300ec14f760?cp=1"
         },
         {
@@ -162,15 +171,6 @@
             "price": 24000,
             "imageUrl": "https://shop-phinf.pstatic.net/20260916_105/1789564730450k9jw9_PNG/123697563498499150_1715444943.png",
             "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13705832906",
-            "soldOut": false,
-            "categoryUrl": "https://m.smartstore.naver.com/deepdiveroasters/category/811c59eb9bcc48fc9fbe6300ec14f760?cp=1"
-        },
-        {
-            "store": "딥다이브",
-            "name": "과테말라 우에우에테낭고 와이칸 워시드 200g, 1개",
-            "price": 12000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20260916_105/1789564730450k9jw9_PNG/123697563498499150_1715444943.png",
-            "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13705832905",
             "soldOut": false,
             "categoryUrl": "https://m.smartstore.naver.com/deepdiveroasters/category/811c59eb9bcc48fc9fbe6300ec14f760?cp=1"
         },
@@ -482,6 +482,15 @@
         },
         {
             "store": "먼스커피",
+            "name": "[먼스커피] 너티초코 블렌드 스페셜티 원두 500g",
+            "price": 25000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20251001_56/1759258788290c7TAU_PNG/76585719784266521_1722002598.png",
+            "productUrl": "https://smartstore.naver.com/monthcoffee/products/10498056473",
+            "soldOut": false,
+            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
+        },
+        {
+            "store": "먼스커피",
             "name": "[먼스커피] 파나마 핀카 하트만 게이샤 내추럴 100g",
             "price": 30000,
             "imageUrl": "https://shop-phinf.pstatic.net/20261030_118/17933405937399g8MF_JPEG/127473413867492613_2128796385.jpg",
@@ -495,51 +504,6 @@
             "price": 22000,
             "imageUrl": "https://shop-phinf.pstatic.net/20261130_120/17960205628497WbXl_JPEG/42765271990885264_1693888817.jpg",
             "productUrl": "https://smartstore.naver.com/monthcoffee/products/13909878873",
-            "soldOut": false,
-            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
-        },
-        {
-            "store": "먼스커피",
-            "name": "[먼스커피] 블라썸 블렌드 스페셜티 원두 500g",
-            "price": 27000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20251001_72/1759258771026JHkDL_PNG/13418710509750473_355818735.png",
-            "productUrl": "https://smartstore.naver.com/monthcoffee/products/12484933693",
-            "soldOut": false,
-            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
-        },
-        {
-            "store": "먼스커피",
-            "name": "[먼스커피] 블라썸 블렌드 스페셜티 원두 1kg",
-            "price": 45000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20250930_214/1759239652287u1GRN_JPEG/30706105409752883_677755073.jpg",
-            "productUrl": "https://smartstore.naver.com/monthcoffee/products/12484440650",
-            "soldOut": false,
-            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
-        },
-        {
-            "store": "먼스커피",
-            "name": "[먼스커피] 에티오피아 알로 치라카 허니 100g",
-            "price": 14000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20261216_285/17974011045229aPqn_JPEG/131534018776619157_1069037027.jpg",
-            "productUrl": "https://smartstore.naver.com/monthcoffee/products/13954427508",
-            "soldOut": false,
-            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
-        },
-        {
-            "store": "먼스커피",
-            "name": "[먼스커피] 브라질 파젠다 호도무뇨 게이샤 다크룸 퍼멘테이션 내추럴 16/18 100g",
-            "price": 15000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20261216_33/1797400876677U5rjz_JPEG/131533726807960610_855004783.jpg",
-            "productUrl": "https://smartstore.naver.com/monthcoffee/products/13954420040",
-            "soldOut": false,
-            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
-        },
-        {
-            "store": "먼스커피",
-            "name": "[먼스커피] 코스타리카 로스 산토스 디카페인 200g",
-            "price": 16000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20260410_185/17758218516291wmkr_PNG/16968581340571385_1582902144.png",
-            "productUrl": "https://smartstore.naver.com/monthcoffee/products/13382710193",
             "soldOut": false,
             "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
         },
@@ -563,10 +527,64 @@
         },
         {
             "store": "먼스커피",
+            "name": "[먼스커피] 케냐 카루만디 AA 워시드 200g",
+            "price": 16000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20251124_246/1763971944894AQRWM_JPEG/26956798616805482_1060991365.jpg",
+            "productUrl": "https://smartstore.naver.com/monthcoffee/products/12728657507",
+            "soldOut": false,
+            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
+        },
+        {
+            "store": "먼스커피",
+            "name": "[먼스커피] 블라썸 블렌드 스페셜티 원두 500g",
+            "price": 27000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20251001_72/1759258771026JHkDL_PNG/13418710509750473_355818735.png",
+            "productUrl": "https://smartstore.naver.com/monthcoffee/products/12484933693",
+            "soldOut": false,
+            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
+        },
+        {
+            "store": "먼스커피",
+            "name": "[먼스커피] 블라썸 블렌드 스페셜티 원두 1kg",
+            "price": 45000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20250930_214/1759239652287u1GRN_JPEG/30706105409752883_677755073.jpg",
+            "productUrl": "https://smartstore.naver.com/monthcoffee/products/12484440650",
+            "soldOut": false,
+            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
+        },
+        {
+            "store": "먼스커피",
+            "name": "[먼스커피] 너티초코 블렌드 스페셜티 원두 200g",
+            "price": 13000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20260420_88/1776611512719Atg0r_JPEG/48579002798608617_1962834197.jpg",
+            "productUrl": "https://smartstore.naver.com/monthcoffee/products/5107397386",
+            "soldOut": false,
+            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
+        },
+        {
+            "store": "먼스커피",
+            "name": "[대용량,납품,사무실원두] 고소한 마호가니 블렌드 원두커피 5kg",
+            "price": 115500,
+            "imageUrl": "https://shop-phinf.pstatic.net/20260401_216/17750547541850hhs7_JPEG/28649666333246987_2006165308.jpg",
+            "productUrl": "https://smartstore.naver.com/monthcoffee/products/13338978906",
+            "soldOut": false,
+            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
+        },
+        {
+            "store": "먼스커피",
             "name": "[먼스커피] 디카페인 스페셜티 원두 500g",
             "price": 25000,
             "imageUrl": "https://shop-phinf.pstatic.net/20251001_153/1759258688311azwTH_PNG/93391610322030118_52626605.png",
             "productUrl": "https://smartstore.naver.com/monthcoffee/products/10698060412",
+            "soldOut": false,
+            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
+        },
+        {
+            "store": "먼스커피",
+            "name": "[대용량,납품,사무실원두] 고소한 마호가니 블렌드 원두커피 1kg",
+            "price": 24200,
+            "imageUrl": "https://shop-phinf.pstatic.net/20260119_149/1768748933908BuBtC_JPEG/6353960733153092_537545109.jpg",
+            "productUrl": "https://smartstore.naver.com/monthcoffee/products/10078798593",
             "soldOut": false,
             "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
         },
@@ -590,10 +608,19 @@
         },
         {
             "store": "먼스커피",
-            "name": "[먼스커피] 너티초코 블렌드 스페셜티 원두 200g",
-            "price": 13000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20260420_88/1776611512719Atg0r_JPEG/48579002798608617_1962834197.jpg",
-            "productUrl": "https://smartstore.naver.com/monthcoffee/products/5107397386",
+            "name": "[먼스커피] 에티오피아 알로 치라카 허니 100g",
+            "price": 14000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261216_285/17974011045229aPqn_JPEG/131534018776619157_1069037027.jpg",
+            "productUrl": "https://smartstore.naver.com/monthcoffee/products/13954427508",
+            "soldOut": false,
+            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
+        },
+        {
+            "store": "먼스커피",
+            "name": "[먼스커피] 브라질 파젠다 호도무뇨 게이샤 다크룸 퍼멘테이션 내추럴 16/18 100g",
+            "price": 15000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261216_33/1797400876677U5rjz_JPEG/131533726807960610_855004783.jpg",
+            "productUrl": "https://smartstore.naver.com/monthcoffee/products/13954420040",
             "soldOut": false,
             "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
         },
@@ -725,10 +752,10 @@
         },
         {
             "store": "먼스커피",
-            "name": "[대용량,납품,사무실원두] 고소한 마호가니 블렌드 원두커피 5kg",
-            "price": 115500,
-            "imageUrl": "https://shop-phinf.pstatic.net/20260401_216/17750547541850hhs7_JPEG/28649666333246987_2006165308.jpg",
-            "productUrl": "https://smartstore.naver.com/monthcoffee/products/13338978906",
+            "name": "[먼스커피] 코스타리카 로스 산토스 디카페인 200g",
+            "price": 16000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20260410_185/17758218516291wmkr_PNG/16968581340571385_1582902144.png",
+            "productUrl": "https://smartstore.naver.com/monthcoffee/products/13382710193",
             "soldOut": false,
             "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
         },
@@ -779,29 +806,11 @@
         },
         {
             "store": "먼스커피",
-            "name": "[먼스커피] 케냐 카루만디 AA 워시드 200g",
-            "price": 16000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20251124_246/1763971944894AQRWM_JPEG/26956798616805482_1060991365.jpg",
-            "productUrl": "https://smartstore.naver.com/monthcoffee/products/12728657507",
-            "soldOut": false,
-            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
-        },
-        {
-            "store": "먼스커피",
             "name": "[먼스커피] 에티오피아 벤치마지 게샤 워시드 200g",
             "price": 17000,
             "imageUrl": "https://shop-phinf.pstatic.net/20251124_107/1763971764791gVKFI_JPEG/92487121829762912_1833705675.jpg",
             "productUrl": "https://smartstore.naver.com/monthcoffee/products/12728650968",
             "soldOut": true,
-            "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
-        },
-        {
-            "store": "먼스커피",
-            "name": "[먼스커피] 너티초코 블렌드 스페셜티 원두 500g",
-            "price": 25000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20251001_56/1759258788290c7TAU_PNG/76585719784266521_1722002598.png",
-            "productUrl": "https://smartstore.naver.com/monthcoffee/products/10498056473",
-            "soldOut": false,
             "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
         }
     ]
