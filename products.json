@@ -77,19 +77,10 @@
         },
         {
             "store": "딥다이브",
-            "name": "에티오피아 구지 함벨라 고요 무산소 내추럴 100g, 1개",
-            "price": 14500,
-            "imageUrl": "https://shop-phinf.pstatic.net/20261027_128/1793088771344Rqsdp_PNG/7798670097099247_1765191429.png",
-            "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13834727743",
-            "soldOut": false,
-            "categoryUrl": "https://m.smartstore.naver.com/deepdiveroasters/category/811c59eb9bcc48fc9fbe6300ec14f760?cp=1"
-        },
-        {
-            "store": "딥다이브",
-            "name": "과테말라 우에우에테낭고 와이칸 워시드 200g, 1개",
-            "price": 12000,
+            "name": "과테말라 우에우에테낭고 와이칸 워시드 500g, 1개",
+            "price": 24000,
             "imageUrl": "https://shop-phinf.pstatic.net/20260916_105/1789564730450k9jw9_PNG/123697563498499150_1715444943.png",
-            "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13705832905",
+            "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13705832906",
             "soldOut": false,
             "categoryUrl": "https://m.smartstore.naver.com/deepdiveroasters/category/811c59eb9bcc48fc9fbe6300ec14f760?cp=1"
         },
@@ -109,6 +100,15 @@
             "imageUrl": "https://shop-phinf.pstatic.net/20261103_268/1793708139238k2WL3_PNG/33878077279271801_1972787394.png",
             "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13849342015",
             "soldOut": true,
+            "categoryUrl": "https://m.smartstore.naver.com/deepdiveroasters/category/811c59eb9bcc48fc9fbe6300ec14f760?cp=1"
+        },
+        {
+            "store": "딥다이브",
+            "name": "에티오피아 구지 함벨라 고요 무산소 내추럴 100g, 1개",
+            "price": 14500,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261027_128/1793088771344Rqsdp_PNG/7798670097099247_1765191429.png",
+            "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13834727743",
+            "soldOut": false,
             "categoryUrl": "https://m.smartstore.naver.com/deepdiveroasters/category/811c59eb9bcc48fc9fbe6300ec14f760?cp=1"
         },
         {
@@ -167,10 +167,10 @@
         },
         {
             "store": "딥다이브",
-            "name": "과테말라 우에우에테낭고 와이칸 워시드 500g, 1개",
-            "price": 24000,
+            "name": "과테말라 우에우에테낭고 와이칸 워시드 200g, 1개",
+            "price": 12000,
             "imageUrl": "https://shop-phinf.pstatic.net/20260916_105/1789564730450k9jw9_PNG/123697563498499150_1715444943.png",
-            "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13705832906",
+            "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13705832905",
             "soldOut": false,
             "categoryUrl": "https://m.smartstore.naver.com/deepdiveroasters/category/811c59eb9bcc48fc9fbe6300ec14f760?cp=1"
         },
