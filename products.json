@@ -1,23 +1,32 @@
 {
     "success": true,
-    "count": 90,
-    "last_scraped": "2026-12-25 06:03",
+    "count": 97,
+    "last_scraped": "2026-12-26 00:30",
     "products": [
         {
             "store": "존스몰",
-            "name": "100g 파나마 레리다 로마 게이샤 워시드",
-            "price": 39000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20261021_145/17925680958321C2TC_PNG/19437301685847964_24865512.png",
-            "productUrl": "https://smartstore.naver.com/johnsrcoffee/products/13825229422",
+            "name": "200g 에티오피아 무라고 찰초 내추럴",
+            "price": 22000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261211_118/1796977407774rMPs7_PNG/14875293370622358_1748507352.png",
+            "productUrl": "https://smartstore.naver.com/johnsrcoffee/products/13943600154",
             "soldOut": true,
             "categoryUrl": "https://m.smartstore.naver.com/johnsrcoffee/category/ALL?cp=1"
         },
         {
             "store": "존스몰",
-            "name": "150g 에티오피아 알로 무라고 워시드",
-            "price": 24000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20260914_277/1789395676634OH2p6_PNG/71825967407865208_685343757.png",
-            "productUrl": "https://smartstore.naver.com/johnsrcoffee/products/13761017083",
+            "name": "50g 파나마 하이유 로스 라호네스 게이샤 내추럴",
+            "price": 48000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261212_298/1797015068591KD6KI_PNG/59478527662024788_207920938.png",
+            "productUrl": "https://smartstore.naver.com/johnsrcoffee/products/13943789416",
+            "soldOut": false,
+            "categoryUrl": "https://m.smartstore.naver.com/johnsrcoffee/category/ALL?cp=1"
+        },
+        {
+            "store": "존스몰",
+            "name": "200g 에티오피아 부르사 화이트 허니",
+            "price": 26000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261211_130/1796976853576jKcXA_PNG/38656420567422980_1122156811.png",
+            "productUrl": "https://smartstore.naver.com/johnsrcoffee/products/13943619640",
             "soldOut": true,
             "categoryUrl": "https://m.smartstore.naver.com/johnsrcoffee/category/ALL?cp=1"
         },
@@ -25,16 +34,25 @@
             "store": "존스몰",
             "name": "200g 에티오피아 루모다모 워시드",
             "price": 20000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20261022_230/1792605338397hn0LW_PNG/106541019350875979_1348782493.png",
-            "productUrl": "https://smartstore.naver.com/johnsrcoffee/products/12697102355",
-            "soldOut": true,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261211_170/17969771388035n8NE_PNG/129010107703665798_2098524202.png",
+            "productUrl": "https://smartstore.naver.com/johnsrcoffee/products/13943571362",
+            "soldOut": false,
+            "categoryUrl": "https://m.smartstore.naver.com/johnsrcoffee/category/ALL?cp=1"
+        },
+        {
+            "store": "존스몰",
+            "name": "150g 온두라스 벤자민 파즈 라 살사 SL28 워시드",
+            "price": 23000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261210_275/1796828856413vcKU0_PNG/110764537349135855_640606843.png",
+            "productUrl": "https://smartstore.naver.com/johnsrcoffee/products/13943551017",
+            "soldOut": false,
             "categoryUrl": "https://m.smartstore.naver.com/johnsrcoffee/category/ALL?cp=1"
         },
         {
             "store": "존스몰",
             "name": "200g 과테말라 SHB 디카페인",
             "price": 18000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20251003_166/17594823540992TXdy_PNG/13657606911632894_1244814736.png",
+            "imageUrl": "https://shop-phinf.pstatic.net/20261209_261/1796814747576or4kt_PNG/45369632388931680_1746809386.png",
             "productUrl": "https://smartstore.naver.com/johnsrcoffee/products/12497752778",
             "soldOut": false,
             "categoryUrl": "https://m.smartstore.naver.com/johnsrcoffee/category/ALL?cp=1"
@@ -43,7 +61,7 @@
             "store": "존스몰",
             "name": "에스프레소 블랜드",
             "price": 15000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20250714_44/17524295251333j6lQ_PNG/236272364518802_1409429482.png",
+            "imageUrl": "https://shop-phinf.pstatic.net/20261209_253/1796803058073rOeSB_PNG/5968751148454745_1088698446.png",
             "productUrl": "https://smartstore.naver.com/johnsrcoffee/products/12099728814",
             "soldOut": false,
             "categoryUrl": "https://m.smartstore.naver.com/johnsrcoffee/category/ALL?cp=1"
@@ -52,25 +70,16 @@
             "store": "존스몰",
             "name": "베이스먼트 블랜드",
             "price": 14000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20250412_277/17443990464652Abo1_PNG/1014331814764601_462428912.png",
+            "imageUrl": "https://shop-phinf.pstatic.net/20261209_146/1796814619522TbPh2_PNG/130947541632040270_1362484878.png",
             "productUrl": "https://smartstore.naver.com/johnsrcoffee/products/11708144083",
             "soldOut": false,
             "categoryUrl": "https://m.smartstore.naver.com/johnsrcoffee/category/ALL?cp=1"
         },
         {
             "store": "존스몰",
-            "name": "100g 세로아줄 게이샤 하이브리드 워시드",
-            "price": 38000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20260206_229/1770315711763FGdJF_JPEG/104448503847982565_1506580271.jpg",
-            "productUrl": "https://smartstore.naver.com/johnsrcoffee/products/11332560795",
-            "soldOut": true,
-            "categoryUrl": "https://m.smartstore.naver.com/johnsrcoffee/category/ALL?cp=1"
-        },
-        {
-            "store": "존스몰",
             "name": "시즈널 블랜드",
             "price": 17000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20250412_50/1744398697030dftOG_PNG/11012201403827903_1119708765.png",
+            "imageUrl": "https://shop-phinf.pstatic.net/20261209_184/1796814689903kScLk_PNG/72585595993367490_810200782.png",
             "productUrl": "https://smartstore.naver.com/johnsrcoffee/products/11213802394",
             "soldOut": false,
             "categoryUrl": "https://m.smartstore.naver.com/johnsrcoffee/category/ALL?cp=1"
@@ -320,19 +329,19 @@
         },
         {
             "store": "아이덴티티",
-            "name": "미드센추리 블렌드(500g)",
-            "price": 28000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20230517_28/1684334407086kNqe4_JPEG/10473568909288088_486539008.jpg",
-            "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/6684177246",
+            "name": "콜롬비아 엑셀소 디카페인 마운틴 워터(500g)",
+            "price": 20000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20240708_67/1720426987407fkOst_PNG/19135977227120175_548667200.png",
+            "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/6759930938",
             "soldOut": false,
             "categoryUrl": "https://m.smartstore.naver.com/identity_coffeelab/category/ALL?cp=1"
         },
         {
             "store": "아이덴티티",
-            "name": "콜롬비아 엑셀소 디카페인 마운틴 워터(500g)",
-            "price": 20000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20240708_67/1720426987407fkOst_PNG/19135977227120175_548667200.png",
-            "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/6759930938",
+            "name": "미드센추리 블렌드(500g)",
+            "price": 28000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20230517_28/1684334407086kNqe4_JPEG/10473568909288088_486539008.jpg",
+            "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/6684177246",
             "soldOut": false,
             "categoryUrl": "https://m.smartstore.naver.com/identity_coffeelab/category/ALL?cp=1"
         },
@@ -347,37 +356,10 @@
         },
         {
             "store": "아이덴티티",
-            "name": "에티오피아 구지 함벨라 와테 허니(150g)",
-            "price": 16700,
-            "imageUrl": "https://shop-phinf.pstatic.net/20261210_30/17968827047141e3IM_PNG/131015618952127699_168240265.png",
-            "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/13939994976",
-            "soldOut": false,
-            "categoryUrl": "https://m.smartstore.naver.com/identity_coffeelab/category/ALL?cp=1"
-        },
-        {
-            "store": "아이덴티티",
-            "name": "에티오피아 할로 베리티 워시드 드라이 퍼먼테이션(150g)",
-            "price": 10300,
-            "imageUrl": "https://shop-phinf.pstatic.net/20260827_136/17878113559356LcmW_PNG/37381568348207994_2037639933.png",
-            "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/13735841214",
-            "soldOut": false,
-            "categoryUrl": "https://m.smartstore.naver.com/identity_coffeelab/category/ALL?cp=1"
-        },
-        {
-            "store": "아이덴티티",
-            "name": "칠린 블렌드(200g)",
-            "price": 11000,
+            "name": "칠린 블렌드(1kg) (분쇄요청불가)",
+            "price": 39000,
             "imageUrl": "https://shop-phinf.pstatic.net/20230517_207/1684334458287qw8xp_JPEG/11671851087082677_2102761776.jpg",
-            "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/4701816481",
-            "soldOut": false,
-            "categoryUrl": "https://m.smartstore.naver.com/identity_coffeelab/category/ALL?cp=1"
-        },
-        {
-            "store": "아이덴티티",
-            "name": "미드센추리 블렌드(1kg) (분쇄요청불가)",
-            "price": 48000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20230517_28/1684334407086kNqe4_JPEG/10473568909288088_486539008.jpg",
-            "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/6684189550",
+            "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/4705726740",
             "soldOut": false,
             "categoryUrl": "https://m.smartstore.naver.com/identity_coffeelab/category/ALL?cp=1"
         },
@@ -392,10 +374,37 @@
         },
         {
             "store": "아이덴티티",
-            "name": "칠린 블렌드(1kg) (분쇄요청불가)",
-            "price": 39000,
+            "name": "칠린 블렌드(200g)",
+            "price": 11000,
             "imageUrl": "https://shop-phinf.pstatic.net/20230517_207/1684334458287qw8xp_JPEG/11671851087082677_2102761776.jpg",
-            "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/4705726740",
+            "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/4701816481",
+            "soldOut": false,
+            "categoryUrl": "https://m.smartstore.naver.com/identity_coffeelab/category/ALL?cp=1"
+        },
+        {
+            "store": "아이덴티티",
+            "name": "에티오피아 구지 함벨라 와테 허니(150g)",
+            "price": 16700,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261210_30/17968827047141e3IM_PNG/131015618952127699_168240265.png",
+            "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/13939994976",
+            "soldOut": false,
+            "categoryUrl": "https://m.smartstore.naver.com/identity_coffeelab/category/ALL?cp=1"
+        },
+        {
+            "store": "아이덴티티",
+            "name": "미드센추리 블렌드(1kg) (분쇄요청불가)",
+            "price": 48000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20230517_28/1684334407086kNqe4_JPEG/10473568909288088_486539008.jpg",
+            "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/6684189550",
+            "soldOut": false,
+            "categoryUrl": "https://m.smartstore.naver.com/identity_coffeelab/category/ALL?cp=1"
+        },
+        {
+            "store": "아이덴티티",
+            "name": "에티오피아 할로 베리티 워시드 드라이 퍼먼테이션(150g)",
+            "price": 10300,
+            "imageUrl": "https://shop-phinf.pstatic.net/20260827_136/17878113559356LcmW_PNG/37381568348207994_2037639933.png",
+            "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/13735841214",
             "soldOut": false,
             "categoryUrl": "https://m.smartstore.naver.com/identity_coffeelab/category/ALL?cp=1"
         },
@@ -405,15 +414,6 @@
             "price": 19000,
             "imageUrl": "https://shop-phinf.pstatic.net/20261210_38/1796882824409sce0t_PNG/131015687515826801_505804807.png",
             "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/13939999226",
-            "soldOut": false,
-            "categoryUrl": "https://m.smartstore.naver.com/identity_coffeelab/category/ALL?cp=1"
-        },
-        {
-            "store": "아이덴티티",
-            "name": "키치 블렌드(500g)",
-            "price": 22000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20230517_52/1684334535598kk4mk_JPEG/10473697410152257_790442239.jpg",
-            "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/8562820586",
             "soldOut": false,
             "categoryUrl": "https://m.smartstore.naver.com/identity_coffeelab/category/ALL?cp=1"
         },
@@ -446,10 +446,28 @@
         },
         {
             "store": "아이덴티티",
-            "name": "케냐 뉴 조마 AA 워시드 [ACT옥션랏](150g)",
-            "price": 18000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20261020_150/1792478875033yN0Ht_PNG/86593097987135262_1851055649.png",
-            "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/13823223713",
+            "name": "키치 블렌드(500g)",
+            "price": 22000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20230517_52/1684334535598kk4mk_JPEG/10473697410152257_790442239.jpg",
+            "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/8562820586",
+            "soldOut": false,
+            "categoryUrl": "https://m.smartstore.naver.com/identity_coffeelab/category/ALL?cp=1"
+        },
+        {
+            "store": "아이덴티티",
+            "name": "키치 블렌드(200g)",
+            "price": 10500,
+            "imageUrl": "https://shop-phinf.pstatic.net/20230517_52/1684334535598kk4mk_JPEG/10473697410152257_790442239.jpg",
+            "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/8562808520",
+            "soldOut": false,
+            "categoryUrl": "https://m.smartstore.naver.com/identity_coffeelab/category/ALL?cp=1"
+        },
+        {
+            "store": "아이덴티티",
+            "name": "(시즈널 블렌드) 멀드 와인 블렌드(200g)",
+            "price": 15400,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261224_7/1798069885887I2cbw_PNG/52691623878925431_640486507.png",
+            "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/13971587418",
             "soldOut": false,
             "categoryUrl": "https://m.smartstore.naver.com/identity_coffeelab/category/ALL?cp=1"
         },
@@ -464,10 +482,55 @@
         },
         {
             "store": "아이덴티티",
-            "name": "키치 블렌드(200g)",
-            "price": 10500,
-            "imageUrl": "https://shop-phinf.pstatic.net/20230517_52/1684334535598kk4mk_JPEG/10473697410152257_790442239.jpg",
-            "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/8562808520",
+            "name": "케냐 뉴 조마 AA 워시드 [ACT옥션랏](150g)",
+            "price": 18000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261020_150/1792478875033yN0Ht_PNG/86593097987135262_1851055649.png",
+            "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/13823223713",
+            "soldOut": false,
+            "categoryUrl": "https://m.smartstore.naver.com/identity_coffeelab/category/ALL?cp=1"
+        },
+        {
+            "store": "아이덴티티",
+            "name": "에티오피아 바샤 베켈레 무라고 내추럴(150g)",
+            "price": 14300,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261223_126/1798006586473ccBFK_PNG/19390599417056036_1983980953.png",
+            "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/13971573615",
+            "soldOut": false,
+            "categoryUrl": "https://m.smartstore.naver.com/identity_coffeelab/category/ALL?cp=1"
+        },
+        {
+            "store": "아이덴티티",
+            "name": "(시즈널 블렌드) 멀드 와인 블렌드(500g)",
+            "price": 38000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261224_7/1798069885887I2cbw_PNG/52691623878925431_640486507.png",
+            "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/13971593770",
+            "soldOut": false,
+            "categoryUrl": "https://m.smartstore.naver.com/identity_coffeelab/category/ALL?cp=1"
+        },
+        {
+            "store": "아이덴티티",
+            "name": "콜롬비아 핀카 라 일루시온 치로소 무산소 워시드(36hr)(100g)",
+            "price": 18500,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261223_47/1798006512379Sem2u_PNG/44751517728459947_223351023.png",
+            "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/13971583214",
+            "soldOut": false,
+            "categoryUrl": "https://m.smartstore.naver.com/identity_coffeelab/category/ALL?cp=1"
+        },
+        {
+            "store": "아이덴티티",
+            "name": "온두라스 라 출라 파카마라 워시드(150g)",
+            "price": 12400,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261223_178/1798005815193RAkGL_PNG/8110995269210778_1636579876.png",
+            "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/13971578793",
+            "soldOut": false,
+            "categoryUrl": "https://m.smartstore.naver.com/identity_coffeelab/category/ALL?cp=1"
+        },
+        {
+            "store": "아이덴티티",
+            "name": "에티오피아 시다마 벤사 아다라 케라모 워시드(150g)",
+            "price": 11600,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261223_219/1798005435546sWv0n_PNG/132138349779685718_738689365.png",
+            "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/13971568778",
             "soldOut": false,
             "categoryUrl": "https://m.smartstore.naver.com/identity_coffeelab/category/ALL?cp=1"
         },
