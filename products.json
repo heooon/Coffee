@@ -86,15 +86,6 @@
         },
         {
             "store": "딥다이브",
-            "name": "과테말라 우에우에테낭고 와이칸 워시드 500g, 1개",
-            "price": 24000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20260916_105/1789564730450k9jw9_PNG/123697563498499150_1715444943.png",
-            "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13705832906",
-            "soldOut": false,
-            "categoryUrl": "https://m.smartstore.naver.com/deepdiveroasters/category/811c59eb9bcc48fc9fbe6300ec14f760?cp=1"
-        },
-        {
-            "store": "딥다이브",
             "name": "에티오피아 투레 와지 하로 와추 74110, 74112 내추럴 100g, 1개",
             "price": 11500,
             "imageUrl": "https://shop-phinf.pstatic.net/20261103_159/1793708532393JM6le_PNG/48401045321760218_419175617.png",
@@ -172,6 +163,15 @@
             "imageUrl": "https://shop-phinf.pstatic.net/20260916_280/1789564858849SAkug_PNG/47942955104478152_266327659.png",
             "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13722881210",
             "soldOut": true,
+            "categoryUrl": "https://m.smartstore.naver.com/deepdiveroasters/category/811c59eb9bcc48fc9fbe6300ec14f760?cp=1"
+        },
+        {
+            "store": "딥다이브",
+            "name": "과테말라 우에우에테낭고 와이칸 워시드 500g, 1개",
+            "price": 24000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20260916_105/1789564730450k9jw9_PNG/123697563498499150_1715444943.png",
+            "productUrl": "https://smartstore.naver.com/deepdiveroasters/products/13705832906",
+            "soldOut": false,
             "categoryUrl": "https://m.smartstore.naver.com/deepdiveroasters/category/811c59eb9bcc48fc9fbe6300ec14f760?cp=1"
         },
         {
