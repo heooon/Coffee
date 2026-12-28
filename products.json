@@ -1,7 +1,7 @@
 {
     "success": true,
     "count": 97,
-    "last_scraped": "2026-12-28 05:23",
+    "last_scraped": "2026-12-29 03:34",
     "products": [
         {
             "store": "존스몰",
@@ -342,7 +342,7 @@
             "price": 14300,
             "imageUrl": "https://shop-phinf.pstatic.net/20261223_126/1798006586473ccBFK_PNG/19390599417056036_1983980953.png",
             "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/13971573615",
-            "soldOut": true,
+            "soldOut": false,
             "categoryUrl": "https://m.smartstore.naver.com/identity_coffeelab/category/ALL?cp=1"
         },
         {
@@ -351,7 +351,7 @@
             "price": 11600,
             "imageUrl": "https://shop-phinf.pstatic.net/20261223_219/1798005435546sWv0n_PNG/132138349779685718_738689365.png",
             "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/13971568778",
-            "soldOut": false,
+            "soldOut": true,
             "categoryUrl": "https://m.smartstore.naver.com/identity_coffeelab/category/ALL?cp=1"
         },
         {
@@ -459,7 +459,7 @@
             "price": 16700,
             "imageUrl": "https://shop-phinf.pstatic.net/20261210_30/17968827047141e3IM_PNG/131015618952127699_168240265.png",
             "productUrl": "https://smartstore.naver.com/identity_coffeelab/products/13939994976",
-            "soldOut": false,
+            "soldOut": true,
             "categoryUrl": "https://m.smartstore.naver.com/identity_coffeelab/category/ALL?cp=1"
         },
         {
@@ -576,7 +576,7 @@
             "price": 15000,
             "imageUrl": "https://shop-phinf.pstatic.net/20251001_242/1759255684166jgFsP_JPEG/9119335701999943_1941449697.jpg",
             "productUrl": "https://smartstore.naver.com/monthcoffee/products/6938294768",
-            "soldOut": false,
+            "soldOut": true,
             "categoryUrl": "https://brand.naver.com/monthcoffee/category/5c95a793292747eba7ec012749af448d?cp=1"
         },
         {
