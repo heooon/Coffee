@@ -564,7 +564,7 @@ def main():
     # Fallback for 아이덴티티
     url_identity = "https://m.smartstore.naver.com/identity_coffeelab/category/ALL?cp=1"
     if products_identity is None:
-        products_identity = existing_products_by_category.get(url_identity, [])
+        products_identity = [{**p, "stale": True} for p in existing_products_by_category.get(url_identity, [])]
         print(f"   [백업 복원] 아이덴티티 수집 실패로 기존 데이터를 유지합니다. (복원 개수: {len(products_identity)})")
         
     # Fallback for 먼스커피
