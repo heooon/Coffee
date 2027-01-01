@@ -1,0 +1,27 @@
+name: Identity coffee stock diagnostic
+on:
+  push:
+    branches:
+      - dot/coffee-naver-stock-test-20270101
+    paths:
+      - 'diagnose_identity_stock.py'
+      - '.github/workflows/identity-stock-test.yml'
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - run: python -m pip install requests beautifulsoup4
+      - name: Check existing collector service product fields
+        env:
+          SCRAPER_API_KEY: ${{ secrets.SCRAPER_API_KEY }}
+          SCRAPER_API_PREMIUM: ${{ secrets.SCRAPER_API_PREMIUM }}
+        run: python diagnose_identity_stock.py
