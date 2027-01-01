@@ -1,7 +1,7 @@
 {
     "success": true,
-    "count": 108,
-    "last_scraped": "2027-01-01 11:11",
+    "count": 109,
+    "last_scraped": "2027-01-01 21:13",
     "products": [
         {
             "store": "502",
@@ -126,6 +126,33 @@
             "price": 23000,
             "imageUrl": "https://shop-phinf.pstatic.net/20261210_275/1796828856413vcKU0_PNG/110764537349135855_640606843.png",
             "productUrl": "https://smartstore.naver.com/johnsrcoffee/products/13943551017",
+            "soldOut": true,
+            "categoryUrl": "https://m.smartstore.naver.com/johnsrcoffee/category/ALL?cp=1"
+        },
+        {
+            "store": "존스몰",
+            "name": "200g 과테말라 SHB 디카페인",
+            "price": 18000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261209_261/1796814747576or4kt_PNG/45369632388931680_1746809386.png",
+            "productUrl": "https://smartstore.naver.com/johnsrcoffee/products/12497752778",
+            "soldOut": false,
+            "categoryUrl": "https://m.smartstore.naver.com/johnsrcoffee/category/ALL?cp=1"
+        },
+        {
+            "store": "존스몰",
+            "name": "시즈널 블랜드",
+            "price": 17000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261209_184/1796814689903kScLk_PNG/72585595993367490_810200782.png",
+            "productUrl": "https://smartstore.naver.com/johnsrcoffee/products/11213802394",
+            "soldOut": false,
+            "categoryUrl": "https://m.smartstore.naver.com/johnsrcoffee/category/ALL?cp=1"
+        },
+        {
+            "store": "존스몰",
+            "name": "100g 온두라스 벤자민 파즈 라 살사 게이샤 워시드",
+            "price": 28000,
+            "imageUrl": "https://shop-phinf.pstatic.net/20261230_74/1798628040343eAsmm_PNG/132760993396866602_752218964.png",
+            "productUrl": "https://smartstore.naver.com/johnsrcoffee/products/13985815598",
             "soldOut": false,
             "categoryUrl": "https://m.smartstore.naver.com/johnsrcoffee/category/ALL?cp=1"
         },
@@ -158,15 +185,6 @@
         },
         {
             "store": "존스몰",
-            "name": "200g 과테말라 SHB 디카페인",
-            "price": 18000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20261209_261/1796814747576or4kt_PNG/45369632388931680_1746809386.png",
-            "productUrl": "https://smartstore.naver.com/johnsrcoffee/products/12497752778",
-            "soldOut": false,
-            "categoryUrl": "https://m.smartstore.naver.com/johnsrcoffee/category/ALL?cp=1"
-        },
-        {
-            "store": "존스몰",
             "name": "에스프레소 블랜드",
             "price": 15000,
             "imageUrl": "https://shop-phinf.pstatic.net/20261209_253/1796803058073rOeSB_PNG/5968751148454745_1088698446.png",
@@ -180,15 +198,6 @@
             "price": 14000,
             "imageUrl": "https://shop-phinf.pstatic.net/20261209_146/1796814619522TbPh2_PNG/130947541632040270_1362484878.png",
             "productUrl": "https://smartstore.naver.com/johnsrcoffee/products/11708144083",
-            "soldOut": false,
-            "categoryUrl": "https://m.smartstore.naver.com/johnsrcoffee/category/ALL?cp=1"
-        },
-        {
-            "store": "존스몰",
-            "name": "시즈널 블랜드",
-            "price": 17000,
-            "imageUrl": "https://shop-phinf.pstatic.net/20261209_184/1796814689903kScLk_PNG/72585595993367490_810200782.png",
-            "productUrl": "https://smartstore.naver.com/johnsrcoffee/products/11213802394",
             "soldOut": false,
             "categoryUrl": "https://m.smartstore.naver.com/johnsrcoffee/category/ALL?cp=1"
         },
