@@ -137,16 +137,46 @@ def fetch_url(url, custom_headers=None):
     else:
         return requests.get(url, headers=headers_to_use, verify=False, timeout=10)
 
+def fetch_502_browser_html():
+    """Load the public product page in a normal Chromium browser."""
+    from urllib.parse import urlparse
+    from playwright.sync_api import sync_playwright
+
+    url = "https://502coffee.com/category/%EC%9B%90%EB%91%90/24/"
+    allowed_hosts = ("502coffee.com", "www.502coffee.com")
+
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        try:
+            page = browser.new_page()
+            response = page.goto(url, wait_until="domcontentloaded", timeout=30000)
+            host = urlparse(page.url).hostname
+            print(f"[502] HTTP status: {response.status if response else 'no response'}, host: {host}")
+            if host not in allowed_hosts or not response or response.status != 200:
+                print("[502] Unavailable or unexpected redirect; preserving previous products.")
+                return None
+
+            page.locator(".prdList > li .name a").first.wait_for(state="visible", timeout=10000)
+            if urlparse(page.url).hostname not in allowed_hosts:
+                print("[502] Unexpected redirect; preserving previous products.")
+                return None
+            return page.content()
+        finally:
+            browser.close()
+
 def scrape_502_coffee():
     """Scrapes products from 502 Coffee (Cafe24 site)"""
     products = []
     try:
-        r = fetch_url("https://502coffee.com/category/%EC%9B%90%EB%91%90/24/")
-        if r.status_code != 200:
-            return products
-        
-        soup = BeautifulSoup(r.text, "html.parser")
+        html = fetch_502_browser_html()
+        if html is None:
+            return None
+
+        soup = BeautifulSoup(html, "html.parser")
         items = soup.select(".prdList > li")
+        if not items:
+            print("[502] No product cards; preserving previous products.")
+            return None
         
         for li in items:
             name_tag = li.select_one(".name a")
@@ -161,7 +191,8 @@ def scrape_502_coffee():
                     name = name_tag.text.strip()
             
             if not name:
-                continue
+                print("[502] Product name missing; preserving previous products.")
+                return None
             
             # Exclude drip bags
             if "드립백" in name:
@@ -216,9 +247,12 @@ def scrape_502_coffee():
                 "categoryUrl": "https://502coffee.com/category/%EC%9B%90%EB%91%90/24/"
             })
     except Exception as e:
-        print(f"Error scraping 502 Coffee: {e}")
+        print(f"[502] Browser or parsing failed ({type(e).__name__}); preserving previous products.")
         return None
     
+    if not products or any(p["price"] <= 0 or not p["productUrl"] for p in products):
+        print("[502] Missing or incomplete product data; preserving previous products.")
+        return None
     print("\n==================================================")
     print(f"[성공] 502 Coffee 수집이 완료되었습니다!")
     print(f">> 수집된 신선한 원두 개수: {len(products)}개")
@@ -499,7 +533,7 @@ def main():
     # Fallback for 502 Coffee
     url_502 = "https://502coffee.com/category/%EC%9B%90%EB%91%90/24/"
     if products_502 is None:
-        products_502 = existing_products_by_category.get(url_502, [])
+        products_502 = [{**p, "stale": True} for p in existing_products_by_category.get(url_502, [])]
         print(f"   [백업 복원] 502 Coffee 수집 실패로 기존 데이터를 유지합니다. (복원 개수: {len(products_502)})")
     else:
         print(f"   [502 Coffee] 수집 완료 (수집 개수: {len(products_502)})")

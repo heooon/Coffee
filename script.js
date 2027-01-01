@@ -90,14 +90,17 @@ document.addEventListener("DOMContentLoaded", () => {
         try {
             const total = products.length;
             let soldOutCount = 0;
+            let staleCount = 0;
             
             for (let i = 0; i < products.length; i++) {
-                if (products[i] && products[i].soldOut) {
+                if (products[i] && products[i].stale) {
+                    staleCount++;
+                } else if (products[i] && products[i].soldOut) {
                     soldOutCount++;
                 }
             }
             
-            const inStockCount = total - soldOutCount;
+            const inStockCount = total - soldOutCount - staleCount;
 
             statTotal.textContent = total;
             statSales.textContent = inStockCount;
@@ -136,7 +139,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 }
 
                 const matchesStore = (activeStoreFilter === "all" || storeName === activeStoreFilter);
-                const matchesStock = (!showInStockOnly || !isSoldOut);
+                const matchesStock = (!showInStockOnly || (!isSoldOut && !product.stale));
                 const matchesSearch = productName.toLowerCase().includes(searchQuery.toLowerCase());
                 
                 return (matchesStore && matchesStock && matchesSearch);
@@ -175,7 +178,8 @@ document.addEventListener("DOMContentLoaded", () => {
                     const productName = product.name || "이름 없는 원두";
                     const productPrice = product.price || 0;
                     const productUrl = product.productUrl || "#";
-                    const isSoldOut = !!product.soldOut;
+                    const isStale = !!product.stale;
+                    const isSoldOut = !!product.soldOut && !isStale;
 
                     const card = document.createElement("a");
                     card.href = productUrl;
@@ -220,7 +224,7 @@ document.addEventListener("DOMContentLoaded", () => {
                             </h3>
                             <div class="product-footer">
                                 <div class="price-wrapper">
-                                    <span class="price-label">판매 가격</span>
+                                    <span class="price-label">${isStale ? "저장 가격 · 현재 미확인" : "판매 가격"}</span>
                                     <span class="price-value">${formatPrice(productPrice)}</span>
                                 </div>
                                 <span class="buy-link" title="상품 구매하러 가기">
