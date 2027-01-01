@@ -1,0 +1,55 @@
+name: 502 Coffee browser diagnostic
+on:
+  push:
+    branches:
+      - dot/coffee-502-browser-test-20270101
+    paths:
+      - '.github/workflows/coffee-502-browser-test.yml'
+permissions:
+  contents: read
+jobs:
+  diagnostic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Install browser dependencies
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Check public 502 product page
+        run: |
+          python - <<'PY'
+          from urllib.parse import urlparse
+          from playwright.sync_api import sync_playwright
+          url = "https://502coffee.com/category/%EC%9B%90%EB%91%90/24/"
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              try:
+                  page = browser.new_page()
+                  response = page.goto(url, wait_until="domcontentloaded", timeout=30000)
+                  host = urlparse(page.url).hostname
+                  print("HTTP status:", response.status if response else "no response")
+                  print("Final hostname:", host)
+                  if host not in ("502coffee.com", "www.502coffee.com"):
+                      raise SystemExit("BLOCKED_OR_UNEXPECTED_REDIRECT: stopped; no challenge interaction")
+                  if not response or response.status != 200:
+                      raise SystemExit("HTTP_FAILURE")
+                  try:
+                      page.locator(".prdList > li .name a").first.wait_for(state="visible", timeout=10000)
+                  except Exception:
+                      raise SystemExit("NO_VERIFIED_PRODUCT_CARDS: stopped")
+                  if urlparse(page.url).hostname not in ("502coffee.com", "www.502coffee.com"):
+                      raise SystemExit("BLOCKED_OR_UNEXPECTED_REDIRECT: stopped")
+                  cards = page.locator(".prdList > li")
+                  names = [x.strip() for x in cards.locator(".name a").all_text_contents() if x.strip()]
+                  prices = cards.locator(".description[ec-data-price]").count()
+                  print("Product cards:", cards.count(), "names:", len(names), "price attributes:", prices)
+                  if not names or prices != len(names):
+                      raise SystemExit("INCOMPLETE_PRODUCT_DATA")
+                  print("PASS: public product cards are readable")
+              finally:
+                  browser.close()
+          PY
